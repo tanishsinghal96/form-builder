@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Generator</title>
+    <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+    <h2>Dynamic Form Builder</h2>
+
+    <!-- FIELD CONFIG -->
+    <div id="form-build">
+        <div class="box">
+            <h3>Add Field Configuration</h3>
+
+            <label>
+                Label
+                <input type="text" id="label">
+            </label>
+
+
+
+            <label>
+                Input Type
+                <select id="type">
+                    <option value="text">Text</option>
+                    <option value="number">Number</option>
+                    <option value="email">Email</option>
+                    <option value="password">Password</option>
+                    <option value="date">Date</option>
+                    /* ===============================
+                    FIELD CONFIG COLLECTION LOGIC
+                    Update here if new attributes are added
+                    =============================== */
+                </select>
+            </label>
+
+            <label>
+                Placeholder
+                <input type="text" id="placeholder">
+            </label>
+
+            <label>
+                Required
+                <input type="checkbox" id="required">
+            </label>
+
+            <label>
+                Min (number only)
+                <input type="number" id="min">
+            </label>
+
+            <label>
+                Max (number only)
+                <input type="number" id="max">
+            </label>
+
+            <!-- /* ===============================
+        Add the More specific Attributes if want and also add the condition based field
+        =============================== */ -->
+
+
+            <button id="addField">➕ Add Field</button>
+
+        </div>
+
+        <!-- BUILD FORM -->
+        <div class="box">
+            <button id="buildForm">🚀 Build Form</button>
+        </div>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Label</th>
+                    <th>Type</th>
+                    <th>Placeholder</th>
+                    <th>Required</th>
+                    <th>Min</th>
+                    <th>Max</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="fieldsTable"></tbody>
+        </table>
+
+        
+    </div>
+
+        <!-- GENERATED FORM -->
+        <div class="box">
+            <h3>Generated Form</h3>
+            <form id="finalForm"></form>
+        </div>
+
+        
+
+
+
+    
+
+    <pre class="code-box">
+        <code id="codeOutput"></code>
+        <button id="copy-btn">copy code</button>
+    </pre>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
